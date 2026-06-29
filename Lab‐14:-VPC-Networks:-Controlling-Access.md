@@ -1,7 +1,7 @@
-VPC Networks: Controlling Access
+# VPC Networks: Controlling Access
 An overview of deploying secure web servers on Google Cloud using VPC networks, network tags, and Identity and Access Management (IAM) role boundaries.
 
-Overview & Technologies
+## Overview & Technologies
 Instance Deployment: Provisioned blue (tagged web-server) and green (untagged) Nginx VMs.
 
 Firewall Engineering: Configured an ingress rule (allow-http-web-server) for TCP port 80 and ICMP, scoped exclusively to the web-server tag.
@@ -10,7 +10,7 @@ IAM Audit: Evaluated the separation of duties between Network Admin and Security
 
 Tech Stack: Google Cloud Platform (GCP), Compute Engine, VPC Networking, Cloud Firewall, IAM, Nginx.
 
-Technical Summary
+ ### Technical Summary
 1. Traffic Isolation & Network Tags
 Connectivity tests from an isolated test-vm demonstrated how network tags restrict traffic perimeters:
 
